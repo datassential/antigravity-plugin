@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "datassential",
+  "displayName": "Datassential",
+  "version": "1.0.0",
+  "description": "Your digital F&B insights professional: ask complex questions about menus, consumers, social, or the market and get fast, cited Datassential answers.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Which flavors are growing fastest on QSR menus, and which are predicted to take off next?",
+    "Which coffee flavors are more popular with Gen Z?",
+    "How are GLP-1s influencing menus and consumer habits?"
+  ],
+  "author": {
+    "name": "Datassential",
+    "url": "https://datassential.com/"
+  },
+  "homepage": "https://datassential-ai.datassential.com/mcp/docs",
+  "keywords": [
+    "food",
+    "beverage",
+    "restaurants",
+    "menu-trends",
+    "consumer-insights",
+    "market-research",
+    "foodservice"
+  ]
+}
